@@ -96,9 +96,9 @@ C, Lua, React, Next.js, Unity, Docker, MySQL, Linux, Windows.
 <details>
 <summary>Snapshot details</summary>
 
-Updated 2026-11-22 UTC. 36 public repositories, 35 excluding forks, and 12 primary languages.
+Updated 2026-11-23 UTC. 39 public repositories, 38 excluding forks, and 12 primary languages.
 
-C\#: 10, TypeScript: 4, Rust: 4, Lua: 3, C\+\+: 3, Java: 3, Go: 2, C: 2, Assembly: 1, Astro: 1, Python: 1, Ruby: 1.
+C\#: 12, TypeScript: 5, Rust: 4, Lua: 3, C\+\+: 3, Java: 3, Go: 2, C: 2, Assembly: 1, Astro: 1, Python: 1, Ruby: 1.
 
 Each non-fork public repository with a detected primary language is counted once. These are repository counts, not time spent or proficiency scores.
 
