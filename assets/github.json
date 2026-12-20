@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19",
-  "repositories": 45,
+  "updated": "2026-12-20",
+  "repositories": 46,
   "original": 39,
   "languages": {
-    "C#": 13,
-    "TypeScript": 5,
+    "C#": 12,
+    "TypeScript": 6,
     "Rust": 4,
     "Lua": 3,
     "C++": 3,
