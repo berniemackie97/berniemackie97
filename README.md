@@ -57,15 +57,15 @@ Outside of that: husband, dad, Florida man.
 
 <!-- AUTO:coding-time:START -->
 
-**537 hrs 24 mins tracked** · 17 Dec 2025 to 31 Oct 2026
+**599 hrs 48 mins tracked** · 17 Dec 2025 to 20 Dec 2026
 
 | Language | Time |
 | :--- | ---: |
-| C\# | 314 hrs 44 mins |
-| TypeScript | 59 hrs 30 mins |
-| Markdown | 56 hrs 50 mins |
-| Other | 26 hrs 24 mins |
-| Go | 18 hrs 49 mins |
+| C\# | 336 hrs 36 mins |
+| Markdown | 74 hrs 49 mins |
+| TypeScript | 62 hrs 7 mins |
+| Other | 60 hrs 4 mins |
+| Go | 18 hrs 58 mins |
 
 Source: WakaTime. Tracked editor time; the table shows the top five categories.
 
@@ -96,7 +96,7 @@ C, Lua, React, Next.js, Unity, Docker, MySQL, Linux, Windows.
 <details>
 <summary>Snapshot details</summary>
 
-Updated 2026-12-20 UTC. 46 public repositories, 39 excluding forks, and 12 primary languages.
+Updated 2026-12-21 UTC. 52 public repositories, 39 excluding forks, and 12 primary languages.
 
 C\#: 12, TypeScript: 6, Rust: 4, Lua: 3, C\+\+: 3, Java: 3, Go: 2, C: 2, Assembly: 1, Astro: 1, Python: 1, Ruby: 1.
 
