@@ -1,6 +1,6 @@
 {
-  "period": "17 Dec 2025 to 20 Dec 2026",
-  "total": "599 hrs 48 mins",
+  "period": "17 Dec 2025 to 22 Dec 2026",
+  "total": "599 hrs 49 mins",
   "languages": [
     {
       "name": "C#",
@@ -11,12 +11,12 @@
       "text": "74 hrs 49 mins"
     },
     {
-      "name": "TypeScript",
-      "text": "62 hrs 7 mins"
+      "name": "Other",
+      "text": "72 hrs 21 mins"
     },
     {
-      "name": "Other",
-      "text": "60 hrs 4 mins"
+      "name": "TypeScript",
+      "text": "62 hrs 7 mins"
     },
     {
       "name": "Go",

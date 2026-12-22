@@ -57,14 +57,14 @@ Outside of that: husband, dad, Florida man.
 
 <!-- AUTO:coding-time:START -->
 
-**599 hrs 48 mins tracked** · 17 Dec 2025 to 20 Dec 2026
+**599 hrs 49 mins tracked** · 17 Dec 2025 to 22 Dec 2026
 
 | Language | Time |
 | :--- | ---: |
 | C\# | 336 hrs 36 mins |
 | Markdown | 74 hrs 49 mins |
+| Other | 72 hrs 21 mins |
 | TypeScript | 62 hrs 7 mins |
-| Other | 60 hrs 4 mins |
 | Go | 18 hrs 58 mins |
 
 Source: WakaTime. Tracked editor time; the table shows the top five categories.
@@ -96,7 +96,7 @@ C, Lua, React, Next.js, Unity, Docker, MySQL, Linux, Windows.
 <details>
 <summary>Snapshot details</summary>
 
-Updated 2026-12-21 UTC. 52 public repositories, 39 excluding forks, and 12 primary languages.
+Updated 2026-12-22 UTC. 55 public repositories, 39 excluding forks, and 12 primary languages.
 
 C\#: 12, TypeScript: 6, Rust: 4, Lua: 3, C\+\+: 3, Java: 3, Go: 2, C: 2, Assembly: 1, Astro: 1, Python: 1, Ruby: 1.
 
@@ -120,7 +120,7 @@ Each non-fork public repository with a detected primary language is counted once
 
 <!-- AUTO:blog-posts:START -->
 
-- [Resources to Help You Get Started](https://the-rack.vercel.app/posts/signal-hunt/)
-- [Ridge Beacon](https://the-rack.vercel.app/posts/ridge-beacon/)
+- [My quest guide sent you to a gate you couldn’t pay for](https://the-rack.vercel.app/posts/ghost-route/)
+- [I got the landing right and skipped the whole jump](https://the-rack.vercel.app/posts/jump-arc/)
 
 <!-- AUTO:blog-posts:END -->
